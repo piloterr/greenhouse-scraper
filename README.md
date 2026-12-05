@@ -165,7 +165,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `company_name` | string |  |
 | `requisition_id` | string |  |
 | `first_published` | string |  |
-| `application_deadline` | object |  |
+| `application_deadline` | null |  |
 
 ## Greenhouse Search API
 
@@ -297,7 +297,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].company_name` | string |  |
 | `results[].requisition_id` | string |  |
 | `results[].first_published` | string |  |
-| `results[].application_deadline` | object |  |
+| `results[].application_deadline` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
