@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Greenhouse Job API](#greenhouse-job-api) | `/v2/greenhouse/job` | 1 | Fetch one Greenhouse job by board/id, such as discord/8806482002, or by a job-boards.greenhouse.io job URL. |
-| [Greenhouse Search API](#greenhouse-search-api) | `/v2/greenhouse/search` | 1 | List jobs on a Greenhouse board. query is the board token, such as discord. keyword filters title and location. |
+| [Greenhouse Job API](#greenhouse-job-api) | `/v2/greenhouse/job` | 100 | Fetch one Greenhouse job by board/id, such as discord/8806482002, or by a job-boards.greenhouse.io job URL. |
+| [Greenhouse Search API](#greenhouse-search-api) | `/v2/greenhouse/search` | 100 | List jobs on a Greenhouse board. query is the board token, such as discord. keyword filters title and location. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one Greenhouse job by board/id, such as discord/8806482002, or by a job-boards.greenhouse.io job URL.
 
-`GET | POST https://api.piloterr.com/v2/greenhouse/job` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/greenhouse/job` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -171,7 +171,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List jobs on a Greenhouse board. query is the board token, such as discord. keyword filters title and location.
 
-`GET | POST https://api.piloterr.com/v2/greenhouse/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/greenhouse/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -347,7 +347,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/greenhouse/job` **1**, `/v2/greenhouse/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/greenhouse/job` **100**, `/v2/greenhouse/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Greenhouse API return?
 
