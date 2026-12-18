@@ -8,15 +8,15 @@
 
 The **Piloterr Greenhouse Scraper API** lets you extract public data from Greenhouse as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Greenhouse Job API** — Fetch one Greenhouse job by board/id, such as discord/8806482002, or by a job-boards.greenhouse.io job URL.
-- **Greenhouse Search API** — List jobs on a Greenhouse board.
+- **Greenhouse Job API** — Greenhouse job API: fetch one job posting by board and job ID or by job URL, with the full description, departments and offices.
+- **Greenhouse Search API** — Greenhouse jobs API: list open jobs on a public Greenhouse board by board token or URL, with an optional title and location filter, 20 jobs per page.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Greenhouse Job API](#greenhouse-job-api) | `/v2/greenhouse/job` | 100 | Fetch one Greenhouse job by board/id, such as discord/8806482002, or by a job-boards.greenhouse.io job URL. |
-| [Greenhouse Search API](#greenhouse-search-api) | `/v2/greenhouse/search` | 100 | List jobs on a Greenhouse board. query is the board token, such as discord. keyword filters title and location. |
+| [Greenhouse Job API](#greenhouse-job-api) | `/v2/greenhouse/job` | 100 | Greenhouse job API |
+| [Greenhouse Search API](#greenhouse-search-api) | `/v2/greenhouse/search` | 100 | Greenhouse jobs API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Greenhouse Job API
 
-Fetch one Greenhouse job by board/id, such as discord/8806482002, or by a job-boards.greenhouse.io job URL.
+Greenhouse job API: fetch one job posting by board and job ID or by job URL, with the full description, departments and offices.
 
 `GET | POST https://api.piloterr.com/v2/greenhouse/job` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -169,7 +169,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Greenhouse Search API
 
-List jobs on a Greenhouse board. query is the board token, such as discord. keyword filters title and location.
+Greenhouse jobs API: list open jobs on a public Greenhouse board by board token or URL, with an optional title and location filter, 20 jobs per page.
 
 `GET | POST https://api.piloterr.com/v2/greenhouse/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
